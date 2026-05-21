@@ -1,0 +1,8 @@
+<RCC>
+    <qresource prefix="/puzzle">
+        <file alias="1.png">puzzle/1.png</file>
+        <file alias="2.png">puzzle/2.png</file>
+        <file alias="3.png">puzzle/3.png</file>
+        <file alias="4.png">puzzle/4.png</file>
+    </qresource>
+</RCC>
